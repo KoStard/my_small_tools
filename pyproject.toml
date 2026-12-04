@@ -30,7 +30,7 @@ dependencies = [
     "kaldi-native-fbank>=1.22.4",
     "numpy>=2.4.3",
     "filelock>=4.2.4",
-    "vtracer",
+    "vtracer>=0.6.15",
 ]
 
 [project.scripts]
@@ -48,5 +48,6 @@ youtube-transcribe = "my_small_tools.youtube_transcribe:main"
 create_agent_worktree = "my_small_tools.create_agent_worktree:main"
 video-compress = "my_small_tools.video_compress:main"
 image-compress = "my_small_tools.image_compress:main"
-image-edit = "my_small_tools.image_edit:main"
+img = "my_small_tools.img:main"
+image-edit = "my_small_tools.img:main"
 port = "my_small_tools.port_mgr:main"
